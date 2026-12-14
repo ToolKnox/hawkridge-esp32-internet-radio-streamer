@@ -1,0 +1,389 @@
+{
+    "favorites": 104,
+    "featureFlag": true,
+    "keywords": [
+        "esp32",
+        "streaming radio",
+        "mp3"
+    ],
+    "commentingEnabled": true,
+    "urlString": "SIMPLE-ESP32-Radio-Streamer",
+    "downloadUrl": "https://content.instructables.com/F4C/A7WP/LZSFNSRS/F4CA7WPLZSFNSRS.png",
+    "publishDate": "2024-09-16 12:06:02.0",
+    "usesAutodeskSoftware": false,
+    "showUrl": "/SIMPLE-ESP32-Radio-Streamer/",
+    "title": "SIMPLE ESP32 Radio Streamer",
+    "type": "Step by Step",
+    "locale": "en_US",
+    "homePageFeatureGiftSent": false,
+    "indexTags": ["internal"],
+    "supplies": "<ol><li data-list=\"bullet\">ESP32 Wroom32 Dev Board - any board will work. I used an inexpensive generic kit I ordered online<\/li><li data-list=\"bullet\"><a href=\"https://www.aliexpress.com/item/4000120258701.html?spm=a2g0o.productlist.main.1.15433ea8ZefqiT&amp;algo_pvid=95f2a91d-09de-440b-9136-889093e59923&amp;algo_exp_id=95f2a91d-09de-440b-9136-889093e59923-0&amp;pdp_npi=4%40dis%21CAD%215.44%215.44%21%21%213.87%213.87%21%402103244817235550402591757e75ca%2110000000330569068%21sea%21CA%21700131026%21X&amp;curPageLogUid=MMovhDoe6gCy&amp;utparam-url=scene%3Asearch%7Cquery_from%3A\" rel=\"nofollow noopener noreferrer\">VS1053 MP3 Encoder/Decoder module<\/a><\/li><li data-list=\"bullet\">0.56\" 4 digit<a href=\"https://www.aliexpress.com/item/1005002060466116.html?spm=a2g0o.productlist.main.5.44b7o71mo71mGj&amp;algo_pvid=66d5f76b-bb24-4710-aff9-e2e3c7d36278&amp;algo_exp_id=66d5f76b-bb24-4710-aff9-e2e3c7d36278-2&amp;pdp_npi=4%40dis%21CAD%212.45%212.45%21%21%211.75%211.75%21%402101fb1317236875674451399e2cc2%2112000018595933970%21sea%21CA%21700131026%21X&amp;curPageLogUid=7tZCNRCxeMML&amp;utparam-url=scene%3Asearch%7Cquery_from%3A\" rel=\"nofollow noopener noreferrer\"> 7 Segment LED Clock Display TM-1637 library compatible<\/a><\/li><li data-list=\"bullet\"><a href=\"https://www.aliexpress.com/item/1005005987273911.html?spm=a2g0o.productlist.main.17.527akc7wkc7wcf&amp;algo_pvid=01f7f407-ca19-4daa-8223-a4bfb9b1eec4&amp;algo_exp_id=01f7f407-ca19-4daa-8223-a4bfb9b1eec4-8&amp;pdp_npi=4%40dis%21CAD%213.12%213.12%21%21%212.22%212.22%21%402101e9a217235580873323847e4bda%2112000035192554299%21sea%21CA%21700131026%21X&amp;curPageLogUid=ntS93TWPQc9k&amp;utparam-url=scene%3Asearch%7Cquery_from%3A\" rel=\"nofollow noopener noreferrer\">Coloured acetate sheet<\/a> to make filters for the display to make it more readable (optional).<\/li><li data-list=\"bullet\"><a href=\"https://www.aliexpress.com/item/1005006821516098.html?spm=a2g0o.productlist.main.9.17af63ee66zbdS&amp;algo_pvid=1fdaa5a4-1438-4e36-abbc-9d537d7d2f36&amp;algo_exp_id=1fdaa5a4-1438-4e36-abbc-9d537d7d2f36-4&amp;pdp_npi=4%40dis%21CAD%212.13%212.13%21%21%2110.87%2110.87%21%402101e64117235581305352005e1748%2112000038410766356%21sea%21CA%21700131026%21X&amp;curPageLogUid=HxpNxAahdb1z&amp;utparam-url=scene%3Asearch%7Cquery_from%3A\" rel=\"nofollow noopener noreferrer\">Rotary Encoder Module<\/a> - HW-040 or similar<\/li><li data-list=\"bullet\">SPST momentary contact switch<\/li><li data-list=\"bullet\">10K Ohm pulldown resistor<\/li><li data-list=\"bullet\">50mm x 70mm prototype board. You may want some scrap prototype board to mount the config/reboot button so it's easier to mount to the inside back of the case.<\/li><li data-list=\"bullet\">Wire, solder, M and F terminal strip if you don't want your ESP32 and the VS1053 permanently soldered to the board<\/li><li data-list=\"bullet\"><a href=\"https://www.aliexpress.com/item/1005005037639586.html?spm=a2g0o.productlist.main.9.706e692b1dK2pb&amp;algo_pvid=c07270a0-a1fc-49db-bc26-df2d047c5846&amp;algo_exp_id=c07270a0-a1fc-49db-bc26-df2d047c5846-4&amp;pdp_npi=4%40dis%21CAD%212.19%211.92%21%21%211.56%211.37%21%402101ef6817235556543233886e52ca%2112000031412362817%21sea%21CA%21700131026%21X&amp;curPageLogUid=zP0Ta8EX7CsO&amp;utparam-url=scene%3Asearch%7Cquery_from%3A\" rel=\"nofollow noopener noreferrer\">Audio isolation transformer<\/a> module (you may or may not need this based on the amplifier you're using in your finished project. If you're getting an awful buzzing on your amplifier, you may have a ground loop situation and need an isolation transformer module.<\/li><li data-list=\"bullet\">PLA filament for 3D printed enclosure<\/li><li data-list=\"bullet\">PATIENCE!<\/li><\/ol><p>If you'd prefer to NOT use a USB cable to power the final project, just choose a 5V DC adapter in the 800-1000mAh range and connect it to the 5V and GND pins on the ESP32.<\/p>",
+    "coverImage": {
+        "image": true,
+        "embedType": "NONE",
+        "name": "FA4BXX9LZSFNSRA.png",
+        "modifiedDate": "2024-08-13 09:25:32.0",
+        "width": 591,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/F4C/A7WP/LZSFNSRS/F4CA7WPLZSFNSRS.png",
+        "imageNotes": [],
+        "id": "F4CA7WPLZSFNSRS",
+        "height": 475
+    },
+    "maxStepsAllowed": 151,
+    "id": "E1URLYGLWC4C11Y",
+    "editVersion": 1571,
+    "views": 13700,
+    "hideFromSearchEngine": false,
+    "numStepsByWordCount": 2,
+    "featuredBy": "Penolopy Bulnick",
+    "comments": 1,
+    "author": {
+        "website": {
+            "title": "HausOfPayne",
+            "url": "http://www.hausOfPayne.weebly.com/arduino"
+        },
+        "downloadUrl": "https://content.instructables.com/F9U/GLZS/JVE7OJ98/F9UGLZSJVE7OJ98.png",
+        "about": "Life long maker and Arduino fanatic! Retired High School Computer Science teacher. Go out and make something Wonderful!",
+        "id": "M8V2MO9JV77N46V",
+        "screenName": "hausofpayne17",
+        "isAdmin": false,
+        "followersCount": 36,
+        "recent": [
+            {
+                "urlString": "Quiz-Buzzer-Set-Geopardy8",
+                "downloadUrl": "https://content.instructables.com/F12/FR9A/MVRCDHKW/F12FR9AMVRCDHKW.png",
+                "title": "Quiz Buzzer Set - Geopardy8!"
+            },
+            {
+                "urlString": "MeshComm-a-DIY-Meshtastic-Communicator",
+                "downloadUrl": "https://content.instructables.com/F61/MBA5/MVK57QOY/F61MBA5MVK57QOY.png",
+                "title": "MeshComm - a DIY Meshtastic Communicator"
+            },
+            {
+                "urlString": "VLC-Player-and-Streaming-TV-Remote-Receiver",
+                "downloadUrl": "https://content.instructables.com/FQL/SWH2/MST9AR4V/FQLSWH2MST9AR4V.png",
+                "title": "VLC Player and Streaming TV Remote Receiver"
+            },
+            {
+                "urlString": "ESP32-Air-Conditioner-Control-Module",
+                "downloadUrl": "https://content.instructables.com/F6B/TQ5H/MS6P4IGY/F6BTQ5HMS6P4IGY.png",
+                "title": "ESP32 Air Conditioner Control Module"
+            }
+        ]
+    },
+    "sponsoredFlag": false,
+    "steps": [
+        {
+            "stepIndex": 0,
+            "wordCount": 239,
+            "files": [{
+                "image": true,
+                "embedType": "NONE",
+                "name": "pic1.png",
+                "modifiedDate": "2024-08-13 09:25:23.0",
+                "width": 591,
+                "mosaic": false,
+                "downloadUrl": "https://content.instructables.com/FA4/BXX9/LZSFNSRA/FA4BXX9LZSFNSRA.png",
+                "imageNotes": [],
+                "id": "FA4BXX9LZSFNSRA",
+                "height": 475
+            }],
+            "showUrl": "/SIMPLE-ESP32-Radio-Streamer/",
+            "id": "SU9BNTXLWC4C1QK",
+            "title": "SIMPLE ESP32 Radio Streamer",
+            "body": "<p>I wanted to build a SIMPLE streaming radio 'receiver' for my workbench so I can listen to radio stations while working on projects. It's substantially less complicated than the <a href=\"https://youtu.be/ajb7zBziFXU?si=fXj2QM6UZolfIDeF\" rel=\"nofollow noopener noreferrer\">clock radio project<\/a> I also designed.<\/p><p><strong>Here is a <\/strong><a href=\"https://youtu.be/gCQ2Tnf0ExA\" rel=\"nofollow noopener noreferrer\">demo video<\/a>.<\/p><p>This project is of <strong>intermediate challenge<\/strong>. It's NOT a first project for newbies. ESP32 radio streaming is somewhat complex and you need to not only be comfortable with soldering and 3D printing; you need to be comfortable with Arduino coding and debugging.<\/p><p><br><\/p><p><strong>This is a SIMPLE streamer<\/strong>. No scrolling station, artist, song metadata here. If you want to see this kind of extra information, you're better off choosing another Instructable like Shadowilla's linked below.<\/p><p>Some of its features:<\/p><ol><li data-list=\"bullet\">4 digit, 7 segment LED Display with ability to display letter descriptors for the station ID (ex. 'nPr', '947', 'CLAS' etc)<\/li><li data-list=\"bullet\">Rotary encoder for changing stations<\/li><li data-list=\"bullet\">Save up to 10 stations<\/li><li data-list=\"bullet\">Keep a preferred station as default on power-up<\/li><li data-list=\"bullet\"><strong>Web-based configuration. <\/strong>NO MORE HARDCODING of internet credentials or station URLs!<\/li><\/ol><p>I want to thank:<\/p><ol><li data-list=\"bullet\">Shadowilla for his <a href=\"https://www.instructables.com/HiFi-Online-Radio-Internet-Streaming-With-ESP32-an/\" rel=\"noopener noreferrer\">\"HiFi\" Online Radio<\/a> he published here on Instructables which uses a VS1053 MP3 decoder. He was very helpful with answering my questions.<\/li><li data-list=\"bullet\">The Dronebot Workshop for the tutorial on how to use the <a href=\"https://dronebotworkshop.com/wifimanager/\" rel=\"nofollow noopener noreferrer\">WiFi Manager<\/a> for web-based provisioning of internet credentials and other settings. It also demonstrates how to use SPIFFs to store the preferences in a file on the ESP32.<\/li><\/ol><p><strong>LET'S GET BUILDING!<\/strong><\/p>",
+            "url": "https://www.instructables.com/SIMPLE-ESP32-Radio-Streamer/"
+        },
+        {
+            "stepIndex": 1,
+            "wordCount": 215,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "st4.PNG",
+                    "modifiedDate": "2024-08-13 06:23:43.0",
+                    "width": 597,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTR/KQGA/LZSFN3QH/FTRKQGALZSFN3QH.png",
+                    "imageNotes": [],
+                    "id": "FTRKQGALZSFN3QH",
+                    "height": 449
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "aInside2.png",
+                    "modifiedDate": "2024-08-13 07:48:20.0",
+                    "width": 810,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FKX/ZVGV/LZSFNODC/FKXZVGVLZSFNODC.png",
+                    "imageNotes": [],
+                    "id": "FKXZVGVLZSFNODC",
+                    "height": 443
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "wiring.png",
+                    "modifiedDate": "2024-08-13 17:24:55.0",
+                    "width": 531,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FC4/WOHR/LZSFNUNV/FC4WOHRLZSFNUNV.png",
+                    "imageNotes": [],
+                    "id": "FC4WOHRLZSFNUNV",
+                    "height": 436
+                }
+            ],
+            "showUrl": "/SIMPLE-ESP32-Radio-Streamer/step1/Circuit-Construction/",
+            "id": "SEXB9BELWC4C1QL",
+            "title": "Circuit Construction",
+            "body": "<p><strong><u>This project is not for a first-time maker<\/u><\/strong>. There's an expectation you know the basics of buttons, soldering etc. You can lay out your circuit design as you feel is best for your needs. A Fritzing diagram would be REALLY cluttered so it was not created.<\/p><p>The pin mappings for the various components are in the image.<\/p><p>This is a 'tight' circuit that was designed to fit on a 50mm x 70mm prototype board and fit in a compact 3D printed enclosure. If you're going to use the same 3D printed box, just take your time with the close soldering that is required.<\/p><p>As stated in the circuit list, the Config/Reboot button is wired like a standard Arduino pushbutton with one side going to GND through a 10K pulldown resistor and to the GPIO pin on the ESP32. The other side goes to 5V.<\/p><p>By all means breadboard it first to get it working.<\/p><p>For compactness, I trimmed the strain relief fins off the audio jack that goes in to the 'Phone' jack on the VS1053 module so the cable can bend in the tight box. The other side is wired directly to the pins on the isolation transformer. Just use a continuity tester to find the corresponding solder pads that match the audio jack.<\/p>",
+            "url": "https://www.instructables.com/SIMPLE-ESP32-Radio-Streamer/step1/Circuit-Construction/"
+        },
+        {
+            "stepIndex": 2,
+            "wordCount": 265,
+            "files": [
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "SuperSimpleStreamingSourceFinal.ino",
+                    "modifiedDate": "2024-08-13 08:14:48.0",
+                    "downloadUrl": "https://content.instructables.com/FX0/FSD7/LZSFNPR6/FX0FSD7LZSFNPR6.ino",
+                    "id": "FX0FSD7LZSFNPR6"
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "displayText.h",
+                    "modifiedDate": "2024-08-13 08:14:48.0",
+                    "downloadUrl": "https://content.instructables.com/FMG/BNVS/LZSFNPR7/FMGBNVSLZSFNPR7.h",
+                    "id": "FMGBNVSLZSFNPR7"
+                },
+                {
+                    "image": false,
+                    "embedType": "NONE",
+                    "name": "configSave.h",
+                    "modifiedDate": "2024-08-13 08:14:49.0",
+                    "downloadUrl": "https://content.instructables.com/FY4/Z99M/LZSFNPS2/FY4Z99MLZSFNPS2.h",
+                    "id": "FY4Z99MLZSFNPS2"
+                }
+            ],
+            "showUrl": "/SIMPLE-ESP32-Radio-Streamer/step2/Upload-the-Sketch/",
+            "id": "SD8MBKZLZSFN4CP",
+            "title": "Upload the Sketch",
+            "body": "<p>This sketch uses the VS1053_ext library and the ESP32 WiFiManager library as well as the TM1637 display module libraries. Make sure they're downloaded and installed in your IDE.<\/p><p>For simplicity, you can use the VS1053_ext \"fritz\" sketch to test your circuit with a known, working URL. You'll need to provide your own network credentials and a valid URL in that sketch. Make sure you change the pin mappings to match the circuit.<\/p><p>Create a new folder and call it 'SuperSimpleStreamingSourceFinal' and put the 3 files in the folder. Open your Arduino IDE and open the project.<\/p><p>Once it's open, upload this project sketch and restart the ESP32 with the Config/Reboot button held down so the circuit will enter Configuration mode.<\/p><p><br><\/p><p><br><\/p><p><strong>IMPORTANT:<\/strong><\/p><p>There is a block of 3 lines of code in the VS1053_ext.cpp file in the <strong>.begin() <\/strong>function that I had to <u>comment out<\/u> because the board I use would not start up correctly most times. The comment in the .cpp file even says, \"May not work for all boards\". It took some hunting. If you're finding the board is not properly starting up after the player.begin() command in setup(), try commenting out these lines.<\/p><p>The displayText.h class handles parsing the stationIDs for rendering in the LED display.<\/p><p>The configSave.h class handles reading the preferences and saving the preferences.<\/p><p>You may want to UNCOMMENT the SPIFFS format line in the configSave.h class file. It will format the SPIFFS file space on the ESP32 if one does not already exist. You can uncomment it and re-upload the sketch once you've had it create the SPIFF area.<\/p>",
+            "url": "https://www.instructables.com/SIMPLE-ESP32-Radio-Streamer/step2/Upload-the-Sketch/"
+        },
+        {
+            "stepIndex": 3,
+            "wordCount": 273,
+            "files": [
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "accessPt1.png",
+                    "modifiedDate": "2024-08-13 07:48:39.0",
+                    "width": 366,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FAR/5EO2/LZSFNODI/FAR5EO2LZSFNODI.png",
+                    "imageNotes": [],
+                    "id": "FAR5EO2LZSFNODI",
+                    "height": 229
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "accessPt2.png",
+                    "modifiedDate": "2024-08-13 07:48:40.0",
+                    "width": 244,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FBL/SJ6X/LZSFNODQ/FBLSJ6XLZSFNODQ.png",
+                    "imageNotes": [],
+                    "id": "FBLSJ6XLZSFNODQ",
+                    "height": 405
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "accessPt3.png",
+                    "modifiedDate": "2024-08-13 07:48:41.0",
+                    "width": 403,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FTW/AEON/LZSFNODR/FTWAEONLZSFNODR.png",
+                    "imageNotes": [],
+                    "id": "FTWAEONLZSFNODR",
+                    "height": 382
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "anPr.png",
+                    "modifiedDate": "2024-08-13 08:16:38.0",
+                    "width": 514,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FWQ/RJDI/LZSFNPZ0/FWQRJDILZSFNPZ0.png",
+                    "imageNotes": [],
+                    "id": "FWQRJDILZSFNPZ0",
+                    "height": 278
+                }
+            ],
+            "showUrl": "/SIMPLE-ESP32-Radio-Streamer/step3/Configuring-Your-Streamer/",
+            "id": "S2OPIXPLZSFNPZJ",
+            "title": "Configuring Your Streamer",
+            "body": "<p>With \"CFG\" showing in the display, open a device like a phone or laptop and go to the network browser.<\/p><p>Select \"RadioAP\". This is a webserver created by the ESP32. Click 'Connect'.<\/p><p>A browser will open on your device and show the WiFiManager.<\/p><p>Click on Configure 'Configure WiFi'.<\/p><p>Enter your home network's WiFi network and password.<\/p><p>Then enter at least one Station ID. You can use numbers (ex. '947') or any letter that can be represented on a 7 segment LED. Ex:<\/p><p><strong>AbCcdEFfGHhIJLnOoPrStUuY1234567890-_<\/strong><\/p><p>You may use up to 4 characters for a station ID.<\/p><p>Enter the URL for the streaming station you want to play.<\/p><p>You may use <a href=\"https://fmstream.org/index.php?c=FT\" rel=\"nofollow noopener noreferrer\">this website<\/a> to search for station URLs.<\/p><p>NOTE: Some stations are slow connections (ex. 48kbps) and may not be playable with the VS1053_ext library. Choose the fastest connection offered.<\/p><p>MAKE SURE YOU'VE entered your network <strong>ssid <\/strong>and <strong>password <\/strong>at the top of the screen before proceeding.<\/p><p>Once you've entered your stations and URLs, click the SAVE button at the bottom of the screen.<\/p><p>The program will attempt to save the data and then the ESP32 will restart and attempt to sign in to the network you specified. It will attempt to play the first station.<\/p><p>If all was saved correctly, you should be able to rotate the encoder to move through the stations. Pausing on a station will cause the ESP32 to then attempt to connect to that URL and play the station.<\/p><p>To save the displayed station as your <strong>preferred/default<\/strong> station, press the encoder knob. You will see, \"SF\" (save favourite) to indicate the station was saved to the EEPROM as the preferred station.<\/p>",
+            "url": "https://www.instructables.com/SIMPLE-ESP32-Radio-Streamer/step3/Configuring-Your-Streamer/"
+        },
+        {
+            "stepIndex": 4,
+            "wordCount": 119,
+            "files": [
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FTY/7GB3/LZSFNPG8/forge-derivs/75330b0f1/case1f.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "case1f.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2024-08-13 08:11:28.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FCV/LE7Y/LZSFNU8R/FCVLE7YLZSFNU8R.png",
+                        "imageNotes": [],
+                        "id": "FCVLE7YLZSFNU8R",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "case1f.stl",
+                    "modifiedDate": "2024-08-13 08:11:11.0",
+                    "downloadUrl": "https://content.instructables.com/FTY/7GB3/LZSFNPG8/FTY7GB3LZSFNPG8.stl",
+                    "id": "FTY7GB3LZSFNPG8",
+                    "embedResourceUrl": "https://content.instructables.com/FTY/7GB3/LZSFNPG8/FTY7GB3LZSFNPG8.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/F70/ENHR/LZSFNPGL/forge-derivs/f7fb52951/lid1f.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "lid1f.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2024-08-13 08:11:29.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FCB/7D62/LZSFNNA6/FCB7D62LZSFNNA6.png",
+                        "imageNotes": [],
+                        "id": "FCB7D62LZSFNNA6",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "lid1f.stl",
+                    "modifiedDate": "2024-08-13 08:11:11.0",
+                    "downloadUrl": "https://content.instructables.com/F70/ENHR/LZSFNPGL/F70ENHRLZSFNPGL.stl",
+                    "id": "F70ENHRLZSFNPGL",
+                    "embedResourceUrl": "https://content.instructables.com/F70/ENHR/LZSFNPGL/F70ENHRLZSFNPGL.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": true,
+                    "embedType": "NONE",
+                    "name": "aInside2.png",
+                    "modifiedDate": "2024-08-13 08:16:20.0",
+                    "width": 810,
+                    "mosaic": false,
+                    "downloadUrl": "https://content.instructables.com/FR8/A9VT/LZSFNPYI/FR8A9VTLZSFNPYI.png",
+                    "imageNotes": [],
+                    "id": "FR8A9VTLZSFNPYI",
+                    "height": 443
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FQO/D1JA/LZSFNRIM/forge-derivs/fc4011c41/Dknob.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "Dknob.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2024-08-13 08:44:36.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/FO1/0L8L/LZSFNOU5/FO10L8LLZSFNOU5.png",
+                        "imageNotes": [],
+                        "id": "FO10L8LLZSFNOU5",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "Dknob.stl",
+                    "modifiedDate": "2024-08-13 08:44:19.0",
+                    "downloadUrl": "https://content.instructables.com/FQO/D1JA/LZSFNRIM/FQOD1JALZSFNRIM.stl",
+                    "id": "FQOD1JALZSFNRIM",
+                    "embedResourceUrl": "https://content.instructables.com/FQO/D1JA/LZSFNRIM/FQOD1JALZSFNRIM.stl",
+                    "embedHost": "instructables.com"
+                },
+                {
+                    "image": false,
+                    "embedHtmlCode": "<iframe src=\"https://content.instructables.com/static/3dviewer/index.html?svf=https://content.instructables.com/FYG/KP4N/LZSFNRJ3/forge-derivs/a4dafd341/ridgedKnob.svf\"><\/iframe>",
+                    "embedCoverImage": {
+                        "image": true,
+                        "embedType": "NONE",
+                        "name": "ridgedKnob.svf.png01_thumb_200x200.png",
+                        "modifiedDate": "2024-08-13 08:44:45.0",
+                        "width": 200,
+                        "mosaic": false,
+                        "downloadUrl": "https://content.instructables.com/F60/OFHU/LZSFNP9L/F60OFHULZSFNP9L.png",
+                        "imageNotes": [],
+                        "id": "F60OFHULZSFNP9L",
+                        "height": 200
+                    },
+                    "embedType": "RICH",
+                    "name": "ridgedKnob.stl",
+                    "modifiedDate": "2024-08-13 08:44:19.0",
+                    "downloadUrl": "https://content.instructables.com/FYG/KP4N/LZSFNRJ3/FYGKP4NLZSFNRJ3.stl",
+                    "id": "FYGKP4NLZSFNRJ3",
+                    "embedResourceUrl": "https://content.instructables.com/FYG/KP4N/LZSFNRJ3/FYGKP4NLZSFNRJ3.stl",
+                    "embedHost": "instructables.com"
+                }
+            ],
+            "showUrl": "/SIMPLE-ESP32-Radio-Streamer/step4/3D-Printing-Your-Enclosure/",
+            "id": "S8VRU42LZSFNPZP",
+            "title": "3D Printing Your Enclosure",
+            "body": "<p>Download these .STL files and slice them with your printer's software. I used 5% infill and support. Print them in your desired filament type/colour.<\/p><p>You may need to file the corners of the lid's lip to have it fit the case.<\/p><p>Two kinds of knob files are provided. Most of the encoder modules have a D-type shaft. So print the appropriate knob for your encoder or use a different knob. You may need a bit of hot glue to make the Dknob fit snuggly to the shaft.<\/p><p>Use small screws to mount the circuit board and isolation transformer(if used) inside the enclosure.<\/p><p>Hook everything up and try it out!<\/p><p><strong>ENJOY YOUR MP3 Streamer!<\/strong><\/p><p class=\"ql-align-center\"><strong><u>NOW GO AND MAKE SOMETHING WONDERFUL!<\/u><\/strong><\/p>",
+            "url": "https://www.instructables.com/SIMPLE-ESP32-Radio-Streamer/step4/3D-Printing-Your-Enclosure/"
+        }
+    ],
+    "classifications": [{
+        "channels": [{
+            "name": "microcontrollers",
+            "title": "Microcontrollers",
+            "type": "channel"
+        }],
+        "name": "circuits",
+        "title": "Circuits",
+        "type": "category"
+    }],
+    "license": {
+        "fullName": "Attribution-NonCommercial-ShareAlike",
+        "shortName": "by-nc-sa",
+        "url": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    },
+    "editUrl": "/editInstructable/edit/E1URLYGLWC4C11Y",
+    "modifiedDate": "2025-07-18 10:05:14.0",
+    "fullAccessFlag": false,
+    "homePageFeatureFlag": false,
+    "files": [{
+        "image": true,
+        "embedType": "NONE",
+        "name": "pic3.png",
+        "modifiedDate": "2024-08-13 08:30:04.0",
+        "width": 442,
+        "mosaic": false,
+        "downloadUrl": "https://content.instructables.com/FGF/ZQKT/LZSFNQNY/FGFZQKTLZSFNQNY.png",
+        "imageNotes": [],
+        "id": "FGFZQKTLZSFNQNY",
+        "height": 382
+    }],
+    "suppliesFiles": [],
+    "status": "PUBLISHED",
+    "featuredDate": "2024-08-13 12:28:26.0"
+}

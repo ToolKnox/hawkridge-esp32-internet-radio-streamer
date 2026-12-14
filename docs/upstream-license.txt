@@ -1,0 +1,4 @@
+Instructables licence field: Attribution-NonCommercial-ShareAlike (by-nc-sa) - https://creativecommons.org/licenses/by-nc-sa/4.0/
+Article: https://www.instructables.com/SIMPLE-ESP32-Radio-Streamer/ by hausofpayne17 (Gord Payne).
+Covers the article text, the attached files and the author photos.
+Full legal code: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
